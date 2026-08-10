@@ -1,0 +1,15 @@
+# Automation Core
+playwright>=1.40.0
+pytest-playwright>=0.4.0
+pytest>=8.0.0
+
+# Data Driven Testing (Excel & CSV)
+openpyxl>=3.1.0
+pandas>=2.0.0
+
+# Interactive HTML Reporting
+pytest-html>=4.1.0
+allure-pytest>=2.13.0
+
+# Framework Utilities
+python-dotenv>=1.0.0
