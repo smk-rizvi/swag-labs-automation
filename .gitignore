@@ -1,0 +1,25 @@
+# 1. Virtual Environments (Huge and OS-specific)
+venv/
+env/
+
+# 2. Python & Pytest Cache (Auto-generated system files)
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 3. Test Reports, Screenshots, and Logs (Changes every run)
+reports/
+*.log
+test-results/
+
+# 4. Playwright & Allure output
+allure-results/
+allure-report/
+
+# 5. Environment Variables & Secrets (Keep credentials safe)
+.env
+.env.*
+
+# 6. Temporary Excel/System Files (Created when Excel is open)
+~$*.xlsx
+.DS_Store
