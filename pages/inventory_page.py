@@ -42,3 +42,7 @@ class InventoryPage(BasePage):
         """Returns a list of all product prices as floats for numerical comparison."""
         prices = self.page.locator(self.inventory_item_prices).all_inner_texts()
         return [float(price.replace('$', '')) for price in prices]
+
+    def click_product_name(self, item_name: str) -> None:
+        """Clicks on a product name to open its details page."""
+        self.page.locator(".inventory_item_name", has_text=item_name).click()
